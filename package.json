@@ -7,7 +7,7 @@
     "test:js": "node -r @babel/register test/index.js",
     "test:mjs": "node test/index.mjs",
     "test:cjs": "node test/index.cjs",
-    "fix:prettier": "prettier --write ./src/* && prettier --write ./test/*",
+    "prettier": "prettier --write ./src/* && prettier --write ./test/*",
     "auto-build": "npm run build",
     "build": "tsc -p tsconfig.json && rollup -c",
     "build-clean": "npm run clean && npm run build",
@@ -22,6 +22,7 @@
   "ethereum": "jasmindreasond.x",
   "exports": {
     ".": {
+      "types": "./dist/index.d.mts",
       "require": "./dist/index.cjs",
       "import": "./dist/index.mjs"
     }
